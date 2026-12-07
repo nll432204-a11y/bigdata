@@ -1,0 +1,17 @@
+{
+    "source": "Binance Public Data BTCUSDT trades January 2024",
+    "total_rows": 52549865,
+    "accepted_rows": 52549865,
+    "parquet_rows": 52549865,
+    "invalid_rows": 0,
+    "invalid_structure_rows": 0,
+    "missing_values": 0,
+    "invalid_numeric_values": 0,
+    "invalid_boolean_values": 0,
+    "invalid_timestamp": 0,
+    "invalid_trade_id": 0,
+    "out_of_range_price": 0,
+    "out_of_range_quantity": 0,
+    "out_of_range_quote_quantity": 0,
+    "duplicate_or_non_increasing_ids": 0
+}
